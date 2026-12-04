@@ -1,2 +1,2 @@
 # skelAI
-A personal AI assistant built from scratch.
+i built this shit mane.
