@@ -40,7 +40,16 @@
 
     <footer>skelAI · Built for you</footer>
   </main>
-  <script src="model.js"></script>
+    <script src="model.js"></script>
   <script src="app.js"></script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .catch(error => console.error("Offline setup failed:", error));
+      });
+    }
+  </script>
 </body>
 </html>
