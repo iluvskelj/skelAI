@@ -1,0 +1,12 @@
+
+{
+  "name": "skelAI",
+  "short_name": "skelAI",
+  "description": "Your personal AI assistant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "orientation": "portrait"
+}
