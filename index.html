@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="skelAI">
+  <title>skelAI</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>skelAI</h1>
+          <p>Your personal AI assistant</p>
+        </div>
+      </div>
+      <span class="status">● ONLINE</span>
+    </header>
+
+    <section id="chat" class="chat">
+      <div class="message bot">
+        <strong>skelAI</strong>
+        <p>Hey! I'm skelAI. I'm your personal assistant. What are we working on today?</p>
+      </div>
+    </section>
+
+    <form id="chat-form">
+      <input id="user-input" type="text"
+        placeholder="Message skelAI..." autocomplete="off">
+      <button type="submit">Send</button>
+    </form>
+
+    <footer>skelAI · Built for you</footer>
+  </main>
+  <script src="model.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
